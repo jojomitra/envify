@@ -1,4 +1,4 @@
-﻿# envify
+# envify
 
 Trace every environment variable across code, `.env` files, Docker Compose, and GitHub Actions, and see what is missing, unused, or unprovisioned.
 

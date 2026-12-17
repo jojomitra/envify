@@ -1,4 +1,4 @@
-﻿---
+---
 name: envify
 description: Trace environment variables across code, .env files, docker-compose, and GitHub Actions without reading secret values.
 ---

@@ -1,4 +1,4 @@
-﻿# envify rules
+# envify rules
 - Python 3.11+ standard library only. Zero third-party runtime dependencies.
 - Keep the entire package under 500 lines across `cli.py`, `scan.py`, and `render.py`.
 - SECURITY INVARIANT: Discard raw secret/value strings immediately at parse time.
