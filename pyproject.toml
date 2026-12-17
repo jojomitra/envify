@@ -1,0 +1,18 @@
+﻿[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envify"
+version = "0.1.0"
+description = "Cross-stack environment variable and deploy lineage graph. Zero secret values ever stored."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+envify = "envify.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["envify*"]
