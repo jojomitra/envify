@@ -1,4 +1,4 @@
-# envify
+﻿# envify
 
 Trace every environment variable across code, `.env` files, Docker Compose, and GitHub Actions, and see what is missing, unused, or unprovisioned.
 
@@ -7,8 +7,8 @@ Trace every environment variable across code, `.env` files, Docker Compose, and 
 ## Quickstart
 
 ```sh
-uvx envify .            # write envify.json and envify.html
-uvx envify . --check    # exit 1 on an unguarded code read with no .env.example, compose, or CI provisioning
+uvx --from git+https://github.com/jojomitra/envify envify .            # write envify.json and envify.html
+uvx --from git+https://github.com/jojomitra/envify envify . --check    # exit 1 on an unguarded code read with no .env.example, compose, or CI provisioning
 ```
 
 Open `envify.html` for the full key-by-key lineage matrix, or read `envify.json` in scripts.
@@ -40,3 +40,4 @@ envify records only key names, file paths, line numbers, source kinds, and two b
 ## Agent skill
 
 Copy [`SKILL.md`](SKILL.md) into your agent's skills directory to have envify run before config, Docker, or CI changes.
+
